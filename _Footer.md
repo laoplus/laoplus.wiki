@@ -1,0 +1,1 @@
+- 不明な点がある場合は[LAOPLUS Discord](https://discord.gg/EGWqTuhjrE)で質問してください
