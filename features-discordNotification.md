@@ -25,5 +25,5 @@ Webhook URL の発行にはサーバーの管理者権限が必要です。も�
    **ウェブフック URL をコピー**を選択して、作成された Webhook URL をコピーする  
    ここで投稿に使うアイコンや名前を変更することできます。必須ではありません。
 5. ![image](https://user-images.githubusercontent.com/3516343/143988164-72cf94e0-5573-4457-8f8b-265a2b7aa0db.png)  
-   コピーした Webhook URL を LAOPLUS の**Discord Webhook URL**に貼り付ける
+   コピーした Webhook URL を LAOPLUS の**Discord Webhook URL**に貼り付ける  
    現在入力欄に文字を直接入力できない（入力イベントが Unity に持ってかれてしまう）問題があるため、クリップボードから貼り付けてください
