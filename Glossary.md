@@ -49,7 +49,7 @@ LAOPLUS 内で変数名などに使う英語の呼称をまとめておく場所
 - アイテム: Items
   - アイテムは「装備」を含む全てのアイテム
   - <img src="https://lo.swaytwig.com/assets/webp/item/UI_Icon_RobotParts_MPParts.webp" width="24" />量産型パーツ・<img src="https://lo.swaytwig.com/assets/webp/item/UI_Icon_Equip_ChipSet_T4.webp" width="24" />装備強化用チップセット・<img src="https://lo.swaytwig.com/assets/webp/item/UI_Icon_Consumable_NormalModule.webp" width="24" />一般モジュール・<img src="https://lo.swaytwig.com/assets/webp/item/UI_Icon_Consumable_FlowerBouquet.webp" width="24" />約束の花束・<img src="https://lo.swaytwig.com/assets/webp/item/Ev_Consumable_CurrencyBranch.webp" width="24" />イベントの交換材料とかとかだいたい全部
-- 消耗品: Consumable
+- 消耗品: Consumables
   - 使うことでなくなるもの
   - 「アイテム」の一部
 - 装備: Equipments
