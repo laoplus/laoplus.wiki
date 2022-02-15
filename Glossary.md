@@ -79,7 +79,9 @@ LAOPLUS 内で変数名などに使う英語の呼称をまとめておく場所
 
 - 戦闘: Battle
 - 自動戦闘: Auto Battle
-- 周回: Repeat
+- 周回: ~~ Farm
+  - レベリング周回: EXP Farm
+  - 資源周回: Resource Farm
 - ウェーブ: Waves
 - ラウンド: Rounds
   - 戦闘のウェーブの中にある、誰かの AP が溜まったら始まるやつ
