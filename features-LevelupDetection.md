@@ -1,6 +1,6 @@
 # レベリング通知
 
-![image](https://user-images.githubusercontent.com/3516343/155613663-6d49efd3-2357-49eb-a150-397df9122280.png)
+![image](https://user-images.githubusercontent.com/3516343/155614266-b5dafa33-b254-4b0a-90e4-e2a23ccba7e9.png)
 
 出撃中の部隊メンバーのレベル・スキルレベルを監視して、**全員が**目標を満たしたときに通知する機能です。
 
